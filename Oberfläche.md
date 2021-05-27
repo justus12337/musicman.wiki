@@ -17,7 +17,7 @@
 13. Wiedergabeliste
 
 ## Dateimenü
-[img/ui_file.png](Dateimenü)
+![Das Hauptfenster](img/ui_file.png)
 
 1. Lied öffnen (und abspielen)
 2. Lied öffnen (und nicht direkt abspielen)
