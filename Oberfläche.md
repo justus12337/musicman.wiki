@@ -1,6 +1,6 @@
 # Oberfläche
 ## Das Hauptfenster
-_Das Bild ist bald da_
+![Das Hauptfenster](img/ui_main.png)
 
 1. Fenstertitel
 2. [Dateimenü](#dateimenü)
@@ -17,7 +17,7 @@ _Das Bild ist bald da_
 13. Wiedergabeliste
 
 ## Dateimenü
-_Das Bild ist bald da_
+[img/ui_file.png](Dateimenü)
 
 1. Lied öffnen (und abspielen)
 2. Lied öffnen (und nicht direkt abspielen)
