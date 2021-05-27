@@ -1,4 +1,3 @@
-# Oberfläche
 ## Das Hauptfenster
 ![Das Hauptfenster](img/ui_main.png)
 
