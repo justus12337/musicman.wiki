@@ -4,7 +4,7 @@
 1. Fenstertitel
 2. [Dateimenü](#dateimenü)
 3. Abspielen / Pausieren
-4. Wiederholungsmodus
+4. [Wiederholungsmodus](Wiederholmodi)
 5. Einstellungen zurücksetzen
 6. Kompressor aktivieren
 7. Kompressoreinstellungen
