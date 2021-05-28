@@ -21,4 +21,4 @@
 1. Lied öffnen (und abspielen)
 2. Lied öffnen (und nicht direkt abspielen)
 3. Aktuelle Wiedergabeliste abspeichern
-4. Gespeicherte Wiedergabelist laden
+4. Gespeicherte Wiedergabeliste laden
